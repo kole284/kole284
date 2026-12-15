@@ -4,7 +4,7 @@
 
 **Looking for an internship** — remote or Belgrade. Open to freelance second.
 
-[**madebykole.dev**](https://madebykole.dev) · [LinkedIn](https://www.linkedin.com/in/TVOJ-LINK) · [CV](https://madebykole.dev) · [mail](mailto:TVOJ@MAIL)
+[**madebykole.dev**](https://madebykole.dev) · [LinkedIn](https://www.linkedin.com/in/nikolakostic-dev/) · [CV](https://madebykole.dev) · [mail](mailto:kontakt@madebykole.dev)
 
 ---
 
